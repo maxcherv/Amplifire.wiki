@@ -64,4 +64,3 @@ QC worries:
 
 Contract:
 - Initially worried about working on privately owned things.
--
