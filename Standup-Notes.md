@@ -17,6 +17,7 @@ Max
 Jacob
 - Ask about Jared's example and if we are required to have fields for objects. Earlier we were told a ERD has just objects and relationships.
 
+
 Andrew C
 - Trying to redo ERD to make it cleaner and more functional.
 
@@ -51,3 +52,16 @@ Matthew
 General Group
 - Are employees objects or roles?
 - Working on setting up timesheets (many forgot their password).
+
+
+StandUp Notes 
+8/3/2021
+
+QC worries:
+- Don't know what we're in for
+- Confused how there are two days of morning testing/qc and they take all morning.
+- Concerned we are not actually learning enough material for 2nd part of project. 
+
+Contract:
+- Initially worried about working on privately owned things.
+-
