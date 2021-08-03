@@ -1,3 +1,5 @@
+## Retrospective notes for August 3rd, 2021.
+
 Max 
 -Positive: I like being thrown into the system with all the exercises as they allow me to learn about what I'm working with a little better. I enjoy the professional environment and tools we are supplemented with. I also appreciate the general quick pace as it forces us to be persistent in our work. Lastly, I appreciate the attitude my colleagues have and the friendly environment that is established with all members of the cohort. 
 
