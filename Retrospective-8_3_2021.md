@@ -12,7 +12,7 @@ Andrew G
 - Negative: Note taking and review has been tough. Typical style is to listen and learn on own. Level of specificity for questions and technical terminology was greater than expected. Minor differences that don't seem as important seem to require more attention.
 
 Andrew C
--Feels confident that I did decently and focused on what I thought was priority. 
+- Feels confident that I did decently and focused on what I thought was priority. 
 
 Jacob
 - Positive: Getting thrown in helps me get a better understanding of how to work with the system.
