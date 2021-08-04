@@ -1,13 +1,11 @@
 # Amplifire
 
-StandUp notes
-7/27/2021
+# 7/27/2021
 
 Squad Name = The Noise
 
 
-StandUp Notes
-7/29/2021
+# 7/29/2021
 
 Max
 - Needs to do better about taking standup notes.
@@ -30,7 +28,8 @@ General Group
 - Us being behind doesn't seem to be our fault yet we suffer for it. Poor prepation in pacing for class. 
 - We understand that there are an absurd amount of questions but this should somewhat be accounted for. The mutual understanding is the platform connection and confusion. 
 
-Standup Notes 7/30/2021
+
+# 7/30/2021
 
 Max
 - Got great feedback on ERD.
@@ -54,8 +53,7 @@ General Group
 - Working on setting up timesheets (many forgot their password).
 
 
-StandUp Notes 
-8/3/2021
+# 8/3/2021
 
 QC worries:
 - Don't know what we're in for
@@ -64,3 +62,22 @@ QC worries:
 
 Contract:
 - Initially worried about working on privately owned things.
+
+
+# 8/4/2021
+
+Max
+- Asked questions about the contract and didn't get any answers
+- Went back and did section 5 exercises
+
+Jacob
+- Stared working on VSCode setup for Apex
+
+Andrew C
+- 
+
+Andrew G
+
+Group
+- Need to review sharing rules vs permission sets
+  - Confusion surrounding when to do what
