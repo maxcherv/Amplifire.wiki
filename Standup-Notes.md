@@ -1,11 +1,11 @@
 # Amplifire
 
-# 7/27/2021
+## 7/27/2021
 
 Squad Name = The Noise
 
 
-# 7/29/2021
+## 7/29/2021
 
 Max
 - Needs to do better about taking standup notes.
@@ -29,7 +29,7 @@ General Group
 - We understand that there are an absurd amount of questions but this should somewhat be accounted for. The mutual understanding is the platform connection and confusion. 
 
 
-# 7/30/2021
+## 7/30/2021
 
 Max
 - Got great feedback on ERD.
@@ -53,7 +53,7 @@ General Group
 - Working on setting up timesheets (many forgot their password).
 
 
-# 8/3/2021
+## 8/3/2021
 
 QC worries:
 - Don't know what we're in for
@@ -64,7 +64,7 @@ Contract:
 - Initially worried about working on privately owned things.
 
 
-# 8/4/2021
+## 8/4/2021
 
 Max
 - Asked questions about the contract and didn't get any answers
