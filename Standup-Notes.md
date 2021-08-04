@@ -80,3 +80,4 @@ Andrew G
 Group
 - Need to review sharing rules vs permission sets
   - Confusion surrounding when to do what
+- Half the group has had 1 on 1s with Jared
