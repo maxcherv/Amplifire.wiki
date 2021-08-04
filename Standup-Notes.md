@@ -74,7 +74,6 @@ Jacob
 - Stared working on VSCode setup for Apex
 
 Andrew C
-- 
 
 Andrew G
 
