@@ -26,3 +26,17 @@ Group
 - Need to review sharing rules vs permission sets
   - Confusion surrounding when to do what
 - Half the group has had 1 on 1s with Jared
+
+## 8/5/2021
+
+Max
+- Working on finishing up coding challenge 4
+
+Jacob
+- Finished coding challenge 4
+- Wished we got more time/help setting up VSCode to work with it
+
+Andrew G
+- Knows how to finish coding challenge 4
+
+Andrew C
