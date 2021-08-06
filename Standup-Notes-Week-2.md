@@ -40,3 +40,11 @@ Andrew G
 - Knows how to finish coding challenge 4
 
 Andrew C
+
+8/6/2021
+
+Jacob- Recommends VScode connection
+-> Highlighting is awesome
+->Autocomplete is super decent
+
+Max
