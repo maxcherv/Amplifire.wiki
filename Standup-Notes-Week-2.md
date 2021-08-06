@@ -50,7 +50,7 @@ Jacob
 - Recommends VScode connection
 - Highlighting is awesome
 - Autocomplete is super decent
-- Will knock out most of the project toight
+- Will knock out most of the project tonight
 
 Andrew G
 - Getting back into programming mentally
