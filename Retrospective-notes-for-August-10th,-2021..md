@@ -15,6 +15,7 @@ Andrew C
 Jacob
 - Positive: Felt like apex went well overall.
 - Liked the amount of practice.
+- Need to spend more time with the 4 pillars and memorizing that.
 - Negative: Wish we had more answers to the exercises last week.
 
 General
