@@ -13,8 +13,9 @@ Andrew C
 - Negative:
 
 Jacob
-- Positive: 
-- Negative:
+- Positive: Felt like apex went well overall.
+- Liked the amount of practice.
+- Negative: Wish we had more answers to the exercises last week.
 
 General
 - 
