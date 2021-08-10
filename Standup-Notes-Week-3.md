@@ -27,4 +27,5 @@ Andrew G
 Andrew C
 
 Jacob
-- We need to do weekly retrospectivve
+- We need to do weekly retrospective
+- Worked on trailheads yesterday
