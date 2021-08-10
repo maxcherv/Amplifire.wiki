@@ -17,3 +17,14 @@ Jacob
 - Needs to add trigger code coverage
 - Otherwise done with the project
 - Needs to update Kanban board
+
+## 8/10/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
+- We need to do weekly retrospectivve
