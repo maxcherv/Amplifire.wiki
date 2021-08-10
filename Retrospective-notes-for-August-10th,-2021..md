@@ -1,8 +1,7 @@
 ## Retrospective notes for August 10th, 2021.
 
-Max 
--Positive: 
-
+Max
+- Positive: 
 - Negative: 
 
 Andrew G
@@ -10,10 +9,12 @@ Andrew G
 - Negative: 
 
 Andrew C
+- Positive: 
+- Negative:
 
 Jacob
 - Positive: 
 - Negative:
 
 General
--  
+- 
