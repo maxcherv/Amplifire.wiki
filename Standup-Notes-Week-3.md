@@ -29,3 +29,13 @@ Andrew C
 Jacob
 - We need to do weekly retrospective
 - Worked on trailheads yesterday
+
+## 8/11/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
