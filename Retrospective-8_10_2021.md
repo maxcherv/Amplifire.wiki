@@ -5,10 +5,11 @@ Max
 - Negative: I felt the amount of resources provided were limited and did not cover all the material that was expected of us.
             I also find myself having trouble with time management. I work extra hours daily and find myself struggling to keep up with 
             assignments, projects, challenges, and badges. I enjoy a fast paced environment but I find myself often worrying about how I am doing
-            in the program. 
+            in the program.
+
 Andrew G
-- Positive: 
-- Negative: 
+- Positive: I feel very good about triggers, their helper classes, and apex in general. I have confidence in my ability to keep up with the program and do well.
+- Negative: I realized in QC that I need to prioritize knowing topics that are less talked about as well. I will make sure to study hard to prevent another red QC.
 
 Andrew C
 - Positive: 
