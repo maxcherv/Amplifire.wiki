@@ -49,9 +49,10 @@ Jacob
 ## 8/12/2021
 
 Max
-
+- Trying to finish a badge 
 Andrew G
-
+- Did a couple badges yesterday
 Andrew C
-
+- I finished 8-2, started working on the project, and was even able to do a couple of badges. 
 Jacob
+-Did a couple badges yesterday. Tomorrow I will be in a different location tomorrow and might have to zoom through phone. 
