@@ -36,23 +36,26 @@ Max
 - Finished P0-2, took while but triggers and testing was completed. 
 
 Andrew G
--Still a little salty from QC but fine otherwise. Really comfortable with things done through challenges projects, and oop.
+- Still a little salty from QC but fine otherwise. Really comfortable with things done through challenges projects, and oop.
 - Very ready to be QC'd again as study routine will get nuts. 
 
 Andrew C
 - Feeling good about being 2nd place in kahoots
 
 Jacob
--Feeling good about learning things through trailheads
+- Feeling good about learning things through trailheads
 -VS code is frustrating and the process to deploy seems to arduous. 
 
 ## 8/12/2021
 
 Max
 - Trying to finish a badge 
+
 Andrew G
 - Did a couple badges yesterday
+
 Andrew C
 - I finished 8-2, started working on the project, and was even able to do a couple of badges. 
+
 Jacob
--Did a couple badges yesterday. Tomorrow I will be in a different location tomorrow and might have to zoom through phone. 
+- Did a couple badges yesterday. Tomorrow I will be in a different location tomorrow and might have to zoom through phone. 
