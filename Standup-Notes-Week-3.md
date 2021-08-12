@@ -38,8 +38,20 @@ Max
 Andrew G
 -Still a little salty from QC but fine otherwise. Really comfortable with things done through challenges projects, and oop.
 - Very ready to be QC'd again as study routine will get nuts. 
+
 Andrew C
 - Feeling good about being 2nd place in kahoots
+
 Jacob
 -Feeling good about learning things through trailheads
 -VS code is frustrating and the process to deploy seems to arduous. 
+
+## 8/12/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
