@@ -69,3 +69,4 @@ Andrew G
 Andrew C
 
 Jacob
+- Don't forget to turn in your time sheets.
