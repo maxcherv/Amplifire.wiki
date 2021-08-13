@@ -59,3 +59,13 @@ Andrew C
 
 Jacob
 - Did a couple badges yesterday. Tomorrow I will be in a different location tomorrow and might have to zoom through phone. 
+
+## 8/13/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
