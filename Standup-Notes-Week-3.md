@@ -63,7 +63,7 @@ Jacob
 ## 8/13/2021
 
 Max
-
+* A lot of confusion and panic with ADP and payments. Sent an email to verify info just in case. 
 Andrew G
 
 Andrew C
