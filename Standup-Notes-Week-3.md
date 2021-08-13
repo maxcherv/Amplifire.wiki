@@ -63,13 +63,19 @@ Jacob
 ## 8/13/2021
 
 Max
-* A lot of confusion and panic with ADP and payments. Sent an email to verify info just in case. 
+- A lot of confusion and panic with ADP and payments. Sent an email to verify info just in case. 
+- Finished the data security badge, almost done with Apex testing badge.
+
 Andrew G
+- Did the exercises we needed to do.
 
 Andrew C
+- Making progress on the project.
+- Need to review some things but understanding most of it.
 
 Jacob
 - Don't forget to turn in your time sheets.
 
 Everyone
 - Working on making sure pay day was done correctly.
+- Figuring out ADP.
