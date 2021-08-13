@@ -70,3 +70,6 @@ Andrew C
 
 Jacob
 - Don't forget to turn in your time sheets.
+
+Everyone
+- Working on making sure pay day was done correctly.
