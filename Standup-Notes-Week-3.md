@@ -75,6 +75,9 @@ Andrew C
 
 Jacob
 - Don't forget to turn in your time sheets.
+- Been working on the project, mostly planning.
+- Knocking out badges slowly but surely.
+- Working towards Apex superbadge.
 
 Everyone
 - Working on making sure pay day was done correctly.
