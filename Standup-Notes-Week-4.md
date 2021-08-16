@@ -20,4 +20,4 @@ Jacob
 
 General
 - Worried about QC
- - Might be unprepared for all facets of the project and what might be asked
+  - Might be unprepared for all facets of the project and what might be asked
