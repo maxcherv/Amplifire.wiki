@@ -1,9 +1,23 @@
 ## 8/16/2021
 
 Max
+- Studied for all the quizzes despite only having 1 quiz
+- Surprised by poor performance on the test
+- Worked on project
 
 Andrew G
+- Felt prepared for the test today but didn't do as well as expected
+- Actively working on the project
 
 Andrew C
+- Studied and did well on the test
+- Got most of the project finished
+- Needs to work on flows
 
 Jacob
+- Worked this weekend on the project and got stuck on small things
+- Need to finish a workflow
+
+General
+- Worried about QC
+ - Might be unprepared for all facets of the project and what might be asked
