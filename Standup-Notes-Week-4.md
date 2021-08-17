@@ -31,3 +31,5 @@ Andrew G
 Andrew C
 
 Jacob
+- Did most of the visualforce basics badge yesterday
+- Done with project, will be working on making it a clean presentation for tomorrow
