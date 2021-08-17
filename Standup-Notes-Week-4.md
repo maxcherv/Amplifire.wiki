@@ -21,3 +21,13 @@ Jacob
 General
 - Worried about QC
   - Might be unprepared for all facets of the project and what might be asked
+
+## 8/17/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
