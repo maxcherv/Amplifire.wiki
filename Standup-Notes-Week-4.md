@@ -33,3 +33,4 @@ Andrew C
 Jacob
 - Did most of the visualforce basics badge yesterday
 - Done with project, will be working on making it a clean presentation for tomorrow
+- Need to do retrospective
