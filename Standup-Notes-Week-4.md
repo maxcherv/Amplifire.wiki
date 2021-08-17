@@ -25,10 +25,15 @@ General
 ## 8/17/2021
 
 Max
+- Finished the first flow
+- Didn't get as much done as he would have liked
 
 Andrew G
+- Finished 3/10 components for the project
+- Will finish the rest of the components today
 
 Andrew C
+- Having issues with field recognition in one of the parts of salesforce automation
 
 Jacob
 - Did most of the visualforce basics badge yesterday
