@@ -43,9 +43,20 @@ Jacob
 ## 8/19/2021
 
 Max
+- Nervous about P1
+- Would like to have project available on Github
 
 Andrew G
+- Felt like P0 was rocky but good enough
+  - Applies to presentation as well
+- More effort will be applied to studying
 
 Andrew C
+- With HTML and CSS I have experience and doing optional stuff on RevaturePro
+- Already know how HTML and CSS work
+- Not sure how to start
 
 Jacob
+- Have used HTML and CSS in the past to build a personal website
+  - Yesterday was a good review
+- Felt like presentation went well
