@@ -60,3 +60,13 @@ Jacob
 - Have used HTML and CSS in the past to build a personal website
   - Yesterday was a good review
 - Felt like presentation went well
+
+## 8/20/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
