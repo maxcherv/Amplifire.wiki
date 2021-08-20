@@ -65,10 +65,11 @@ Jacob
 
 Max
 - Feeling physically weird but otherwise everything seems fine. 
+-Thinks that the visual force material is rushed through and feel like guided exercises would help greatly. 
 
 Andrew G
-
+- 
 Andrew C
-
+- Thinks the content was a little much. Too much all at once but has some previous experience with html and css. 
 Jacob
 -Figured out how to retrieve and deploy to org properly. 
