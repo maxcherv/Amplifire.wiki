@@ -64,9 +64,11 @@ Jacob
 ## 8/20/2021
 
 Max
+- Feeling physically weird but otherwise everything seems fine. 
 
 Andrew G
 
 Andrew C
 
 Jacob
+-Figured out how to retrieve and deploy to org properly. 
