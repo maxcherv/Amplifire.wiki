@@ -68,7 +68,7 @@ Max
 -Thinks that the visual force material is rushed through and feel like guided exercises would help greatly. 
 
 Andrew G
-- 
+- Material was intense. I have a little experience in html and css but feels negligible. Visual force is intriguing with some cross platform mentality. 
 Andrew C
 - Thinks the content was a little much. Too much all at once but has some previous experience with html and css. 
 Jacob
