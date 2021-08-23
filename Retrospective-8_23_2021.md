@@ -12,6 +12,10 @@ of time that I put in I should easily pass all of the exams but I consistently m
 ## Andrew G
 
 ## Andrew C
+* There was too much content for one week. As such, I did poorly in the quizzes. Also, it seems some of the quiz questions wasn't on the study notes, so that affected my grade.
+* Still need to get all of Max's org data onto mine for the project.
+* Need some ideas for my part of the project as well as learn more about Virtual Force
+* All-in-all, was a bad week for me.
 
 ## Jacob
 - This past week was very fast paced and I struggled to keep up
