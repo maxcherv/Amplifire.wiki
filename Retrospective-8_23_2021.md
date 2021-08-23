@@ -1,6 +1,13 @@
 # Retrospective notes for August 23rd, 2021.
 
 ## Max
+-This past week was extremely demanding and tough, 
+- I worked really hard on my P0 and was very happy with how well the presentation went. 
+- I continue to study extremely hard for the quizzes but my results overall are personally disappointing. I feel with the amount 
+of time that I put in I should easily pass all of the exams but I consistently make mistakes on at least one exam per week. 
+- I do believe there was way too much material over this past week and retaining it has become a huge challenge bordering on impossible. 
+- I noticed I am consistently putting in six day work weeks with several hours after regular hours during regular work days and I am still struggling to complete everything that I am tasked with as well as all the tasks I feel I need to do in order to do my very best.
+- I will always give my work my all and always strive to do better but I am noticing a extreme increase in difficulty. One I am not sure fits a reasonable timeline. 
 
 ## Andrew G
 
