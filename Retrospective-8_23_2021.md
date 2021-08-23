@@ -10,6 +10,8 @@ of time that I put in I should easily pass all of the exams but I consistently m
 - I will always give my work my all and always strive to do better but I am noticing a extreme increase in difficulty. One I am not sure fits a reasonable timeline. 
 
 ## Andrew G
+- There was a lot to take in over the last week. I got the gist of it, but I feel like I'm not remembering most of the details.
+- I did meh on the tests today. I think I have a lot of work to do to catch up on the knowledge. Particularly badge stuff.
 
 ## Andrew C
 * There was too much content for one week. As such, I did poorly in the quizzes. Also, it seems some of the quiz questions wasn't on the study notes, so that affected my grade.
