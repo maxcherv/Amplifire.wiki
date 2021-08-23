@@ -7,3 +7,4 @@ Andrew G
 Andrew C
 
 Jacob
+- Need to do weekly retrospective
