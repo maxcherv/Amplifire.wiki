@@ -1,7 +1,7 @@
 # Retrospective notes for August 23rd, 2021.
 
 ## Max
--This past week was extremely demanding and tough, 
+- This past week was extremely demanding and tough, 
 - I worked really hard on my P0 and was very happy with how well the presentation went. 
 - I continue to study extremely hard for the quizzes but my results overall are personally disappointing. I feel with the amount 
 of time that I put in I should easily pass all of the exams but I consistently make mistakes on at least one exam per week. 
