@@ -8,6 +8,9 @@
 - Need a page to interact with those orders from an employee standpoint
 - Would want a page to list all orders but will not count towards our goals
 
+- Could possibly include a page for instructors to make a class quickly and/or add students to that class. (Might be very extra and unnecessary).
+- Need testing across all pages. Pages with controllers need thorough testing. Also remember, one object per controller. 
+
 ## Pages and assignments
 
 ### Page 1
