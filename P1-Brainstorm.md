@@ -10,10 +10,23 @@
 
 - Could possibly include a page for instructors to make a class quickly and/or add students to that class. (Might be very extra and unnecessary).
 - Need testing across all pages. Pages with controllers need thorough testing. Also remember, one object per controller. 
-* Maybe implement a search function that looks for instruments by type (woodwind, brass, percussion, etc)
+- Maybe implement a search function that looks for instruments by type (woodwind, brass, percussion, etc)
+
+## Meeting
+- Stay away from wizards if we can help it
+- We shouldn't need any more triggers
+- The visualforce basics badge is a really good starting point
+- What do we want to display and how can we make it unique?
+- List of record page with a button to view a detailed version of that record
+  - Products
+  - Classes
+- 
+
 ## Pages and assignments
 
 ### Page 1
+- Search page based on type of instrument
+- Andrew C
 
 ### Page 2
 
