@@ -1,6 +1,6 @@
-### Music store
+# Music store
 
-# Brainstorming
+## Brainstorming
 
 - Visualforce is used to display information and interact with it in a user-friendly way
 - Create a landing page for customers to place orders
@@ -10,10 +10,10 @@
 
 ## Pages and assignments
 
-# Page 1
+### Page 1
 
-# Page 2
+### Page 2
 
-# Page 3
+### Page 3
 
-# Page 4
+### Page 4
