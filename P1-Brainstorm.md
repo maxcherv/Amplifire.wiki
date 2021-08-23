@@ -10,7 +10,7 @@
 
 - Could possibly include a page for instructors to make a class quickly and/or add students to that class. (Might be very extra and unnecessary).
 - Need testing across all pages. Pages with controllers need thorough testing. Also remember, one object per controller. 
-
+* Maybe implement a search function that looks for instruments by type (woodwind, brass, percussion, etc)
 ## Pages and assignments
 
 ### Page 1
