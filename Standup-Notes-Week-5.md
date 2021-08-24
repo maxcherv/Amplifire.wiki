@@ -27,23 +27,23 @@ General
 ## 8/24/2021
 
 Max
--QC went better than expected. Enjoyed Numair as the interviewer. 
--Finished Visualforce basics badge
--Kind of nervous about project time wise
+- QC went better than expected. Enjoyed Numair as the interviewer. 
+- Finished Visualforce basics badge
+- Kind of nervous about project time wise
 
 Andrew G
--Felt like QC went really well today. Admittedly I feel like I got a little lucky with the questions.
--Stuff I had to do for P0 I felt really comfortable with.
--Started the VisualForce badge. 
+- Felt like QC went really well today. Admittedly I feel like I got a little lucky with the questions.
+- Stuff I had to do for P0 I felt really comfortable with.
+- Started the VisualForce badge. 
 
 Andrew C
 -Working on the visualforce basics badge. 
 - Felt like I did decently on the QC
-- Felt overwhelmed and was dissapointed with how I did on tests yesterday. 
--Feel like I only have a basic understanding of visualforce
--Started working on the P1 and feel my progress is decent. Definitely a lot of work ahead
+- Felt overwhelmed and was disappointed with how I did on tests yesterday. 
+- Feel like I only have a basic understanding of visualforce
+- Started working on the P1 and feel my progress is decent. Definitely a lot of work ahead
 
 
 Jacob
--Felt QC went really well and was relieved by that. 
+- Felt QC went really well and was relieved by that. 
 - Really trying to figure out how to use SFDX comfortably and I am struggling greatly. Frustrated to say the least. 
