@@ -31,5 +31,10 @@
 ### Page 2
 
 ### Page 3
-
+- Classes page
+- Generic Image
+- Description of Classes
+- Students in class
+- Instruments involved
+- Max C 
 ### Page 4
