@@ -37,13 +37,22 @@ Andrew G
 - Started the VisualForce badge. 
 
 Andrew C
--Working on the visualforce basics badge. 
+- Working on the visualforce basics badge. 
 - Felt like I did decently on the QC
 - Felt overwhelmed and was disappointed with how I did on tests yesterday. 
 - Feel like I only have a basic understanding of visualforce
 - Started working on the P1 and feel my progress is decent. Definitely a lot of work ahead
 
-
 Jacob
 - Felt QC went really well and was relieved by that. 
 - Really trying to figure out how to use SFDX comfortably and I am struggling greatly. Frustrated to say the least. 
+
+## 8/25/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
