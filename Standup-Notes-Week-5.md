@@ -63,3 +63,4 @@ Andrew C
 Jacob
 - Started working on the actual visualforce page
 - Very frustrated with SFDX
+- Will be looking into the experience cloud site and how to make it
