@@ -50,9 +50,16 @@ Jacob
 ## 8/25/2021
 
 Max
+- Having major issues with SFDX
 
 Andrew G
+- Concerned with SFDX issues
+  - Today will start working on trying to get it going
 
 Andrew C
+- Working on the visualforce badge
+- After, will continue working on the project
 
 Jacob
+- Started working on the actual visualforce page
+- Very frustrated with SFDX
