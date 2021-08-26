@@ -68,9 +68,14 @@ Jacob
 ## 8/26/2021
 
 Max
+- Working tirelessly on SFDX
 
 Andrew G
+- Learned the basics of ANT migration tool
+  - Won't help with this project but can be helpful in the future
 
 Andrew C
 
 Jacob
+- Working on being organized for the project
+- Making progress on the VF page and controller
