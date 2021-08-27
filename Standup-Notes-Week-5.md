@@ -79,3 +79,13 @@ Andrew C
 Jacob
 - Working on being organized for the project
 - Making progress on the VF page and controller
+
+## 8/27/2021
+
+Max
+
+Andrew G
+
+Andrew C
+
+Jacob
