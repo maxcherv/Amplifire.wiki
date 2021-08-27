@@ -83,9 +83,20 @@ Jacob
 ## 8/27/2021
 
 Max
+- Supposedly, we have SFDX working
+  - Lots of work went into that
+- Will be able to start visualforce page
 
 Andrew G
+- Wasn't feeling well yesterday
+  - Going to make up for it today
 
 Andrew C
+- Mostly finished with the project
+  - Need to add a few more final things
+- Finished visualforce badge
 
 Jacob
+- Worked with Max last night to make sure everything works with SFDX
+- Making really good progress on visualforce page
+- Hoping to have it done today/tomorrow
