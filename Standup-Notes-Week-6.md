@@ -6,12 +6,12 @@ Max
 - Lots of work to do design wise
 - Need to mesh everyones stuff together
 - Need to display students in class details
- - Having small issues with this
+  - Having small issues with this
 - Feeling rushed on time
 
 Andrew C
 - Did fine on the tests
- - Better than the week before
+  - Better than the week before
 
 Andrew G
 
