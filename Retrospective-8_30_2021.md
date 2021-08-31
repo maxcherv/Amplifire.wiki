@@ -1,7 +1,9 @@
 ## Retrospective notes for August 30th, 2021.
 
 Max
-
+-Very concerned over the project.
+-Very frustrated sfdx, took an entire week to figure out how to deal with metadata
+- Extremely tired from work load both from projects and from studying 
 Andrew C
 
 Andrew G
