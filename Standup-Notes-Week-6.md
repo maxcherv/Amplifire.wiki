@@ -45,3 +45,13 @@ Jacob
 
 Group
 - We need to do styling for P1
+
+## 9/1/2021
+
+Max
+
+Andrew C
+
+Andrew G
+
+Jacob
