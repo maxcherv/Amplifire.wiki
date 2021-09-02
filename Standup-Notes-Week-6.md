@@ -51,14 +51,17 @@ Group
 Max
 - House flooded and i'm exhausted as a result. Ready to rest
 - Very excited for the weekend. 
+
 Andrew C
 - Just focusing on studying for certification. 
 - Kind of nervous about it but time available makes me feel better about it. 
+
 Andrew G
 - Felt our P1 went pretty well. 
 - I was satisfied with my performance on presentation
 - Could be more satisfied with project as other groups really looked nice.
 - Want to do better for next project. 
+
 Jacob
 - Has cert today. Nervous and confident. 
 - Super excited for the three day weekend. 
