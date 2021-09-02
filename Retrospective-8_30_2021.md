@@ -8,6 +8,9 @@ Max
 Andrew C
 
 Andrew G
+- Project 1 was crazy, but a good teamwork experience
+- It was also a good experience for learning visualforce
+- I learned to put more effort into the projects going forward
 
 Jacob
 - Had a lot of issues with the project as a whole
