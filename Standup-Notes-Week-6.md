@@ -21,7 +21,7 @@ Jacob
 - Have a very busy week ahead
 - Studied for certifications over the weekend
 
-## 8/30/2021
+## 8/31/2021
 
 Max
 - Worked till 4:30 on P1
