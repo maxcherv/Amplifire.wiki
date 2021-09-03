@@ -65,3 +65,21 @@ Andrew G
 Jacob
 - Has cert today. Nervous and confident. 
 - Super excited for the three day weekend. 
+
+
+## 9/3/2021
+
+Max
+- Overslept and not happy about it. 
+- Need to study for certification.
+- Need to make sure we have project ready for p2 
+- A little worried as the group's p1 is very scattered at the moment. 
+Jacob 
+
+Andrew G
+- Started certification studies and will be focusing on that.
+- Don't think I'm ready yet but not incredibly worried. 
+Andrew C 
+- Mostly studying for certification
+- Feeling pessimistic about it. 
+- Just trying to focus on subjects I'm struggling with.
