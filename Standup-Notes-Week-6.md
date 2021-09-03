@@ -75,7 +75,7 @@ Max
 - Need to make sure we have project ready for p2 
 - A little worried as the group's p1 is very scattered at the moment. 
 Jacob 
-
+- Tired but feeling better than 6AM
 Andrew G
 - Started certification studies and will be focusing on that.
 - Don't think I'm ready yet but not incredibly worried. 
