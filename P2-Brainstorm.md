@@ -1,4 +1,4 @@
-# P3 - Amplifire Brainstorm
+# P2 - Amplifire Brainstorm
 
 ## Deliverables
 
