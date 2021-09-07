@@ -8,10 +8,11 @@
   - New JS and Apex controller for this feature
 
 ## Page Ideas
-- Coupon insertion
-  - Could require a new object for coupons
+- Coupon insertion.
+  - Could require a new object for coupons.
 - Possible tracking feature tied with an interactive piece. 
 - Possibly an interactive create your own jewelry. 
+- Filtering jewelry based on certain aspects.
 
 ## Work division
 
