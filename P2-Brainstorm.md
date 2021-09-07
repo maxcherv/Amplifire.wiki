@@ -13,6 +13,12 @@
 - Possible tracking feature tied with an interactive piece. 
 - Possibly an interactive create your own jewelry. 
 - Filtering jewelry based on certain aspects.
+- Wish list.
+  - Immediate buy button.
+  - Scheduled buy*.
+- Information page with interactive images for the "4Cs"
+  - Add a quiz at the end
+
 
 ## Work division
 
