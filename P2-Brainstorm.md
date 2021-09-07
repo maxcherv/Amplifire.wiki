@@ -7,8 +7,11 @@
 - Create new component to assist with the buisness (functional)
   - New JS and Apex controller for this feature
 
+## Page Ideas
+- Coupon insertion
+  - Could require a new object for coupons
 - Possible tracking feature tied with an interactive piece. 
- - Possibly an interactive create your own jewelry. 
+- Possibly an interactive create your own jewelry. 
 
 ## Work division
 
