@@ -7,6 +7,9 @@
 - Create new component to assist with the buisness (functional)
   - New JS and Apex controller for this feature
 
+- Possible tracking feature tied with an interactive piece. 
+ - Possibly an interactive create your own jewelry. 
+
 ## Work division
 
 - Jacob
