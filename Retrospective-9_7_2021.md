@@ -1,9 +1,13 @@
 # Retrospective notes for September 7th, 2021.
 
 ## Max
-
+- Last week was incredibly stressful. So many things going on but was very happy it worked out in the end
+- Lost many nights of sleep over working on project, studying, and preparing
+- Was extremely stressed about the certification
+- Because of all the work and deadlines I had so much trouble paying attention to the aura lessons.  
+- Learned very little as a result and have to do a massive amount of studying on my own. 
 ## Andrew G
-
+- 
 ## Andrew C
 
 ## Jacob
