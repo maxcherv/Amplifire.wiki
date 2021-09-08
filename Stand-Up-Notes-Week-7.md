@@ -1,3 +1,5 @@
+9-7-2021
+
 Max
 - feel very nervous about certification
 - Focused on studying that the entire weekend and didnt get a chance to study javascript and aura. 
@@ -10,8 +12,25 @@ Jacob
 - Feel comfortable with pace of aura and where we are currently with aura but recognizes that I need more hands on experience. 
 
 
-Adnrew C
+Andrew C
 - Completely screwed up QC
 - Focusing only on the certification
 - Feels I might pass but worried
 - Need to do Quizzes for today
+
+
+9-8-2021
+
+Max
+- Going to tackle aura super badge  
+- Very relieved to have passed admin certification
+Jacob
+- Not thrilled with QC
+- Almost done with pre requisite badges for aura super badge
+
+Andrew C 
+- Finished the first required badge 
+- Failed admin certification
+- Storm going on outside so weird connection issues may occur
+Andrew G
+- Not feeling great but here and ready. 
