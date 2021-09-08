@@ -23,6 +23,10 @@ Andrew C
 Max
 - Going to tackle aura super badge  
 - Very relieved to have passed admin certification
+- Portfolio presentation was extremely poor. Hard to follow, unprofessional, and just a jumbled mess. 
+- I was frustrated about two things from the presentation. 
+1. We as trainees are expected to and required to give better presentations than long term staff. She was late and just very hard to understand. Made it seem that his was an irrelevant aspect of our training when everyone within the cohort, trainer included understand this is not the case. 
+2. The person who was assigned to help us gave us resources that were a week late and our deadline to create and design our first edition of portfolios is just the same. Seems we are the one who share the consequences of their mistake. 
 
 Jacob
 - Not thrilled with QC
