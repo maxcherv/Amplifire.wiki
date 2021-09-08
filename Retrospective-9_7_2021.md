@@ -1,4 +1,4 @@
-# Retrospective for 9/7/2021
+# Retrospective notes for September 7th, 2021.
 
 ## Max
 
