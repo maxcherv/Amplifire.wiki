@@ -7,7 +7,9 @@
 - Because of all the work and deadlines I had so much trouble paying attention to the aura lessons.  
 - Learned very little as a result and have to do a massive amount of studying on my own. 
 ## Andrew G
-- 
+- Failed the certification exam by one question. Pretty frustrated about that.
+- P1 presentation went decently.
+- Will schedule the next certification exam as soon as I can afford to do so.
 ## Andrew C
 - The week was pretty hard. Studied hard for the certification exam, but didn't pass.
     -focused on the certification, so I did bad on the QC and quizzes
