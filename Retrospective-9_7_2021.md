@@ -9,7 +9,10 @@
 ## Andrew G
 - 
 ## Andrew C
-
+- The week was pretty hard. Studied hard for the certification exam, but didn't pass.
+    -focused on the certification, so I did bad on the QC and quizzes
+- I got far in working on the superbadge
+- Scheduled 2nd attempt of the exam on the 19th
 ## Jacob
 - Last week was very stressful with everything going on, but everything worked out ok.
 - Didn't understand aura components when taught but tried some hands-on exercises over the weekend.
