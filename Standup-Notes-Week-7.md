@@ -41,19 +41,24 @@ Andrew G
 - Not feeling great but here and ready. 
 
 ## 9/9/2021
+
 All
 - Want to go to P3 salesforce showcase
+
 Max
 - Realized I was sick yesterday because today I feel so much better. Still a little something but a huge difference.
 - Going to try and finish up pre-requisite badges for super badge by today. 
+
 Jacob
 - Working on the super badge
 - Finished the pre-requisite badges
 - Little bit tired but music will carry the day
+
 Andrew C
 - Got pretty far on 2nd prerequisite badge. 
 - Fixed bug from yesterday. 
 - 2 more parts for aura component basics
+
 Andrew G
 - Going to try and finish pre-requisites badges 
 - Need to review package development. 
