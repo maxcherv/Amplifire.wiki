@@ -30,7 +30,7 @@ Max
 
 Jacob
 - Not thrilled with QC
-- Almost done with pre requisite badges for aura super badge
+- Almost done with prerequisite badges for aura super badge
 
 Andrew C 
 - Finished the first required badge 
@@ -39,3 +39,13 @@ Andrew C
 
 Andrew G
 - Not feeling great but here and ready. 
+
+## 9/9/2021
+
+Max
+
+Jacob
+
+Andrew C
+
+Andrew G
