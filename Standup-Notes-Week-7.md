@@ -66,9 +66,14 @@ Andrew G
 ## 9/10/2021
 
 Max
-
+- Really stressed about the super badge. Getting stuck on pre-reqs 
+- Kind of an endless cycle in training. Always a last minute race to meet the deadline
+- Concerned we cant even start project because of this badge. 
 Jacob
-
+- Getting closer to completing aura superbadge
+- Getting bogged down with it. Pushing through
 Andrew C
-
+- Still working on superbadge
 Andrew G
+- Feeling on the same boat. Gonna see what I can get done with the superbadge. 
+- Really hoping to start looking at project over the weekend. 
