@@ -62,3 +62,13 @@ Andrew C
 Andrew G
 - Going to try and finish pre-requisites badges 
 - Need to review package development. 
+
+## 9/10/2021
+
+Max
+
+Jacob
+
+Andrew C
+
+Andrew G
