@@ -7,3 +7,7 @@ Andrew C
 Andrew G
 
 Jacob
+- Last week started rough with QC but got better as my comfort level with aura components increased.
+- The required superbadge took a lot out of people but I was able to finish it and understand aura much better because of it.
+- Aura has many more features than visualforce, therefore the learning curve is much steeper.
+- I feel a lot more comfortable with it all and am looking forward to adding it to my list of tools for salesforce.
