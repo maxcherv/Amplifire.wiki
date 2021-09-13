@@ -7,15 +7,18 @@
 - Need to re-fork GitHub for group convenience for P2 
 - Ecstatic that project was extended
 
+
 - Andrew C
 - Finished superbadge
 - Need to start working on P2 
 - Need to study for second attempt on certification
 
-- Andrew G
 
+- Andrew G
 - Did badge stuff this weekend and going to work on badge stuff all day today.
 - Currently on the second pre req but planning on finishing superbadge.
+
+
 
 - Jacob
 - Knocked out Superbadge on friday
