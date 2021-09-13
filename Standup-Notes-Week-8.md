@@ -1,26 +1,23 @@
 ## 9/13/2021
 
-- Max
+Max
 - Worked on badge all weekend
 - Wish I was able to start working on P2. 
 - Forgot to do Portfolio and going to churn that out
 - Need to re-fork GitHub for group convenience for P2 
 - Ecstatic that project was extended
 
-
-- Andrew C
+Andrew C
 - Finished superbadge
 - Need to start working on P2 
 - Need to study for second attempt on certification
 
-
-- Andrew G
+Andrew G
 - Did badge stuff this weekend and going to work on badge stuff all day today.
 - Currently on the second pre req but planning on finishing superbadge.
 
 
-
-- Jacob
+Jacob
 - Knocked out Superbadge on friday
 - Started P2 over weekend
 - Created standard component for header
