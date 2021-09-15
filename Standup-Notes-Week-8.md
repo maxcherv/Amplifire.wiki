@@ -42,6 +42,7 @@ Andrew G
 Jacob
 - Making lots of progress on the aura conversion and the original aura component
 - QC went much better
+- Max and I are planning to pull metadata tomorrow
 
 ## 9/15/2021
 
