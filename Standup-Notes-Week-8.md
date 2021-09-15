@@ -16,10 +16,19 @@ Andrew G
 - Did badge stuff this weekend and going to work on badge stuff all day today.
 - Currently on the second pre req but planning on finishing superbadge.
 
-
 Jacob
-- Knocked out Superbadge on friday
+- Knocked out Superbadge on Friday
 - Started P2 over weekend
 - Created standard component for header
 - Its going to be interesting changing things over
 - Happy project got extended
+
+## 9/15/2021
+
+Max
+
+Andrew C
+
+Andrew G
+
+Jacob
