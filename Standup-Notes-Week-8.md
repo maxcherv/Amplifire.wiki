@@ -23,12 +23,38 @@ Jacob
 - Its going to be interesting changing things over
 - Happy project got extended
 
+## 9/14/2021
+
+Max
+- QC went well
+  - Stayed up too late to study for it
+- Having fun converting homepage
+
+Andrew C
+- Finished the account form page conversion
+
+Andrew G
+- Making badge progress
+- Plan for this week is to finish badge stuff and work on part of P2 until it is done
+  - Do certification study
+  - Do superbadge but is low on priority list
+
+Jacob
+- Making lots of progress on the aura conversion and the original aura component
+- QC went much better
+
 ## 9/15/2021
 
 Max
+- P1 org was reset suddenly and we do not know why
 
 Andrew C
+- Studying for test
+- Need to find ideas for next part of project
 
 Andrew G
+- Have more badge stuff to do but will work on that after content today
 
 Jacob
+- Having issues with metadata from the P1 before us
+  - Wish they had a better understanding of SFDX and metadata
