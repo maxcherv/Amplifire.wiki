@@ -59,3 +59,13 @@ Andrew G
 Jacob
 - Having issues with metadata from the P1 before us
   - Wish they had a better understanding of SFDX and metadata
+
+## 9/16/2021
+
+Max
+
+Andrew C
+
+Andrew G
+
+Jacob
