@@ -63,9 +63,25 @@ Jacob
 ## 9/16/2021
 
 Max
-
+- Time crunch has me nervous
+- Almost done with home page template 
+- Need to test how to view actual products
+- Concerned over lwc and feel theres a lot to study there. 
+- Concerned how tailored we are to one client and what happens when that client might fall through.
+ 
 Andrew C
+- I think I'm almost done with the search page. 
+- Have a little bit of debugging to do
+-> Prevents page from loading. 
+- Doing well other than that
 
 Andrew G
+- Project work all day
+- Nervous about certification, really want to get bearings on project status 
+
 
 Jacob
+- My apex controller sends emails
+- Most metadata stuff is taken care of
+- Making a lot of progress on personal component
+- Time crunch is nerve wracking
