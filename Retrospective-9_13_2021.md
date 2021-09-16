@@ -4,6 +4,7 @@ Max
 - Was a really rough week last week. QC, certification, super badge, and aura tests were very stressful and condensed together like crazy.
 - Was really rushing for super badge and basically lost a week's time for P2. 
 - Aura has a lot more to it and seems very confusing. There's a loss of readability with the level of files for a single page. 
+
 Andrew C
 - Superbadge was far more difficult than I thought.
 - Many of the requirements of the superbadge weren't even explained in the courses.
