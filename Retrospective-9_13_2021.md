@@ -3,6 +3,9 @@
 Max
 
 Andrew C
+- Superbadge was far more difficult than I thought.
+- Many of the requirements of the superbadge weren't even explained in the courses.
+- Need to study for exam, but many of the things in the exam, we never learned in the training
 
 Andrew G
 
