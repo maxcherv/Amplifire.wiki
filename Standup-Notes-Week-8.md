@@ -79,9 +79,18 @@ Andrew G
 - Project work all day
 - Nervous about certification, really want to get bearings on project status 
 
-
 Jacob
 - My apex controller sends emails
 - Most metadata stuff is taken care of
 - Making a lot of progress on personal component
 - Time crunch is nerve wracking
+
+## 9/17/2021
+
+Max
+
+Andrew C
+
+Andrew G
+
+Jacob
