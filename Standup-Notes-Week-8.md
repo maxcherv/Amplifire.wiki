@@ -88,9 +88,18 @@ Jacob
 ## 9/17/2021
 
 Max
-
+- Worked a ton on personal aura component
+- Made great progress with it
+- Took pd1 cert practice test. Lot of studying to do there
 Andrew C
-
+- Think I'm almost finished with the project.
+- Getting the data from salesforce but need to figure out why its not printing
 Andrew G
-
+- Feeling weird today
+- Today is a cert day because my certification is tomorrow morning. 
+- Gonna be working majority of weekend and willing to work together. 
 Jacob
+- Finished my portion of aura component. Apex Testing is done at 95% code coverage.
+- Last 5% is impossible and not worth testing. 
+- Footer is created and is able to be included
+- Foo bar, still giving me issues. 
